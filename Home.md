@@ -8,4 +8,4 @@
 
 **Week 01 Homework Links**
 
-- Your name -- [Title of homework](Link to your homework repo week01)
+- Your Name -- [Title of homework](Link to your homework repo week01)
