@@ -9,3 +9,4 @@
 **Week 01 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo week01)
+- Daniel -- [Week 1: Emoji Playground](https://github.com/DanNoblem/Week01)
