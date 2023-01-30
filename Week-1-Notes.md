@@ -1,2 +1,2 @@
-# Swift Resources
-## I have decided to use [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) to learn swift. Since I have experience in coding I should be able to move through the content at a good pace
+Swift Resources
+I have decided to use [100 Days of SwiftUI](https://www.hackingwithswift.com/100/swiftui) to learn swift. Since I have experience in coding I should be able to move through the content at a good pace
