@@ -27,3 +27,4 @@
 - Tres -- [Week 1: Emoji Playground] (https://github.com/trespimentel/madl_week1)
 - Sam -- [Week 1: Emoji Playground](https://github.com/samankzz/Week01)
 - Herui -- [Week 1: Homework] (https://github.com/metadata0/MoDev/blob/main/Week01.playground/Pages/day%201-3.xcplaygroundpage/Contents.swift)
+- Jocelyn -- [Week 1: Homework] (https://github.com/jw6439/week1)
