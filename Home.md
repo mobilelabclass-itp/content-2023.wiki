@@ -23,3 +23,4 @@
 - Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git)
 - Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01)
 - Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground)
+- Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01)
