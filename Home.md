@@ -17,7 +17,7 @@
 
 - Your Name -- [Title of homework](Link to your homework repo week01)
 - Daniel -- [Week 1: Emoji Playground](https://github.com/DanNoblem/Week01)
-- Lydia -- [Week 1: Emoji Playground](https://github.com/lydia-lll/Week01-HW)
+- Lydia -- [Week 1: Emoji Playground & MemoryGame*UI](https://github.com/lydia-lll/Week01-HW)
 - Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji)
 - Mingren -- [Week 1: Emoji Playground + Unicode Exploration](https://github.com/MingrenFu/Week01)
 - Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git)
