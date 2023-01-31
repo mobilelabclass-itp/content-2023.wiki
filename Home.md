@@ -21,4 +21,4 @@
 - Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji)
 - Mingren -- [Week 1: Emoji Playground](https://github.com/MingrenFu/Week01)
 - Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git)
-- Bosung -- [Week 1: Emoji Playground] (https://github.com/bosunggg/MobileAppDevelopment_Week01)
+- Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01)
