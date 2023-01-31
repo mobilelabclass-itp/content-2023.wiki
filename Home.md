@@ -1,5 +1,12 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 02 Homework
+
+- create a repo for a Xcode playground that makes an 1024x1024 image
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework)
+
+- Your Name -- [Title of homework](Link to your homework repo week01)
+
 ## Week 01 Homework
 
 - create a Xcode playground to explore emoji's and add it to your repo...
@@ -14,4 +21,3 @@
 - Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji)
 - Mingren -- [Week 1: Emoji Playground](https://github.com/MingrenFu/Week01)
 - Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git)
-
