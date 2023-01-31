@@ -1,6 +1,6 @@
-03-3668
+# 03-3668-Mingren-(Michael)
 
-I've decided to use [Swift 5 Essential Training on Linkedin Learning](https://www.linkedin.com/learning/swift-5-essential-training) and [100 days of Swift UI](https://www.hackingwithswift.com/100/swiftui) to support my understanding of Swift programming. 
+I've decided to use [Swift 5 Essential Training on Linkedin Learning](https://www.linkedin.com/learning/swift-5-essential-training) and [100 days of Swift UI](https://www.hackingwithswift.com/100/swiftui) to support my understanding of Swift programming.
 
 As someone with no prior experience in Swift language, I found the lessons from these 2 resources explain the concepts very well and make it comfortable for me to digest the knowledge.
 

@@ -1,4 +1,4 @@
-02-3786
+# 12-3786-Herui-Chen
 
 I'm currently using primarily hackingwithswift as my learning resource, because it's well-structured, beginner-friendly, informative and most importantly, free (lol)
 
