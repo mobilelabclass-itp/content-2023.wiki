@@ -5,7 +5,7 @@
 - create a repo for a Xcode playground that makes an 1024x1024 image
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework)
 
-- Your Name -- [Title of homework](Link to your homework repo week01)
+- Your Name -- [Title of homework](Link to your homework repo Week02-nickname)
 
 ## Week 01 Homework
 
