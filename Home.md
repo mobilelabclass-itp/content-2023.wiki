@@ -25,3 +25,4 @@
 - Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground)
 - Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01)
 - Tres -- [Week 1: Emoji Playground] (https://github.com/trespimentel/madl_week1)
+- Sam -- [Week 1: Emoji Playground](https://github.com/samankzz/Week01)
