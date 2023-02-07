@@ -15,7 +15,7 @@
 - Bosung -- [Week02-Image Playground](https://github.com/bosunggg/MobileAppDevelopment_Week02)
 - Levitia -- [Week02-Image Playground](https://github.com/lvtss/Week02-Lev-Levitia)
 - sam -- [Week02-Image Playground](https://github.com/samankzz/Week02--sam-)
-
+- Joann -- [Week 2: Image Playground](https://github.com/joannmyung/Week2_Image-Playground)
 
 ## Week 01 Homework
 
