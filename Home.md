@@ -15,7 +15,7 @@
 
 **Week 01 Homework Links**
 
-- Your Name -- [Title of homework](Link to your homework repo week01)
+- Your Name -- [Title of homework](Link to your homework repo week01-nickname)
 - Daniel -- [Week 1: Emoji Playground](https://github.com/DanNoblem/Week01)
 - Lydia -- [Week 1: Emoji Playground & MemoryGame\*UI](https://github.com/lydia-lll/Week01-HW)
 - Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji)
@@ -28,5 +28,6 @@
 - Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 --corrected link format--
 - Jocelyn -- [Week 1: Homework](https://github.com/jw6439/week1)
 - Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023)
-
-<!-- - Tres -- [Week 1: Emoji Playground](https://github.com/trespimentel/madl_week1) -->
+- neeti -- [Title of homework](Link to your homework repo week01-nickname)
+- Isaiah -- [Title of homework](Link to your homework repo week01-nickname)
+- Alexsa -- [Title of homework](Link to your homework repo week01-nickname)
