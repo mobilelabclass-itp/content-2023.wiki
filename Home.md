@@ -17,6 +17,7 @@
 - sam -- [Week02-Image Playground](https://github.com/samankzz/Week02--sam-)
 - Joann -- [Week 2: Image Playground](https://github.com/joannmyung/Week2_Image-Playground)
 - Angie -- [week 2 : Image] (https://github.com/Angela-is-here/AppDev_ITP_Spring23/tree/main/Week2)
+- Kota -- [Week 2: Image Playground](https://github.com/kotakuromaru/Week02-Kota)
 
 ## Week 01 Homework
 
