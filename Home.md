@@ -17,18 +17,24 @@
 **Week 01 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo week01-nickname)
-- Daniel -- [Week 1: Emoji Playground](https://github.com/DanNoblem/Week01)
-- Lydia -- [Week 1: Emoji Playground & MemoryGame\*UI](https://github.com/lydia-lll/Week01-HW)
-- Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji)
-- Mingren -- [Week 1: Emoji Playground + Unicode Exploration](https://github.com/MingrenFu/Week01)
-- Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git)
-- Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01)
-- Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground)
-- Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01)
-- Sam -- [Week 1: Emoji Playground](https://github.com/samankzz/Week01)
-- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 --corrected link format--
-- Jocelyn -- [Week 1: Homework](https://github.com/jw6439/week1)
-- Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023)
-- neeti -- [Title of homework](Link to your homework repo week01-nickname)
-- Isaiah -- [Title of homework](Link to your homework repo week01-nickname)
-- Alexsa -- [Title of homework](Link to your homework repo week01-nickname)
+- Daniel -- [Week 1: Emoji Playground](https://github.com/DanNoblem/Week01) --array & random--
+- Lydia -- [Week 1: Emoji Playground & MemoryGame\*UI](https://github.com/lydia-lll/Week01-HW) --struct emojiStory & cs193p--
+- Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji) --array for randomElement--
+- Mingren -- [Week 1: Emoji Playground + Unicode Exploration](https://github.com/MingrenFu/Week01) --UnicodeScalar func array--
+- Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git) --UnicodeScalar array for diary--
+- Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01) --array []no index --
+- Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground) --str += []no array --
+- Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01) --str.startIndex []no array --
+- Sam -- [Week 1: Emoji Playground](https://github.com/samankzz/Week01) --array for String(Character(UnicodeScalar String(format: --
+- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 -- array.append/remove/sorted multi-line string _review_ []corrected link format--
+- Jocelyn -- [Week 1: Homework](https://github.com/jw6439/week1) -- []todo --
+- Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023) --array for _do sleep_ _review_ --
+- neeti -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
+- Isaiah -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
+- Alexsa -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
+
+** references **
+
+- Tres -- [Week 1: Emoji Playground](https://github.com/trespimentel/madl_week1) -- Dictionary Set array.filter array.map enum --
+
+[sleep](https://developer.apple.com/documentation/foundation/thread/1413673-sleep)
