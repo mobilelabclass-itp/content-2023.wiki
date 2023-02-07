@@ -18,6 +18,7 @@
 - Joann -- [Week02-Image Playground](https://github.com/joannmyung/Week2_Image-Playground)
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie)
 - Kota -- [Week 2: Image Playground](https://github.com/kotakuromaru/Week02-Kota)
+- Joanna -- [Week 2: Images Playground](https://github.com/naulli/Week02-Joanna)
 
 ## Week 01 Homework
 
