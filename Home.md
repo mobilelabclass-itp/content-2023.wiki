@@ -24,18 +24,24 @@
 - Levitia -- [Week 1: Emoji Playground](https://github.com/lvtss/Week01-Emoji) --array for randomElement--
 - Mingren -- [Week 1: Emoji Playground + Unicode Exploration](https://github.com/MingrenFu/Week01) --UnicodeScalar func array--
 - Angie -- [Week 1 - Emoji diary + fortune telling with emojis](https://github.com/Angela-is-here/week1Play.git) --UnicodeScalar array for diary--
-- Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01) --array []no index --
-- Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground) --str += []no array --
-- Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01) --str.startIndex []no array --
+- Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01) --array []todo arrary index --
+- Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground) --str += []todo array --
+- Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01) --str.startIndex []todo array --
 - Sam -- [Week 1: Emoji Playground](https://github.com/samankzz/Week01) --array for String(Character(UnicodeScalar String(format: --
-- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 -- array.append/remove/sorted multi-line string _review_ []corrected link format--
+- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 -- array.append/remove/sorted multi-line string _review_ --
 - Jocelyn -- [Week 1: Homework](https://github.com/jw6439/week1) -- []todo --
 - Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023) --array for _do sleep_ _review_ --
 - neeti -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 - Isaiah -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 - Alexsa -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 
-** references **
+**notes**
+
+[]todo
+
+_review_
+
+- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 -- []corrected link format--
 
 - Tres -- [Week 1: Emoji Playground](https://github.com/trespimentel/madl_week1) -- Dictionary Set array.filter array.map enum --
 
