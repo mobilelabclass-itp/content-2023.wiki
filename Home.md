@@ -24,8 +24,9 @@
 - Bosung -- [Week 1: Emoji Playground](https://github.com/bosunggg/MobileAppDevelopment_Week01)
 - Joann -- [Week 1 : Emoji Playground](https://github.com/joannmyung/Emoji-Playground)
 - Joanna -- [Week 1: Emoji Playground](https://github.com/naulli/Week01)
-- Tres -- [Week 1: Emoji Playground](https://github.com/trespimentel/madl_week1)
 - Sam -- [Week 1: Emoji Playground](https://github.com/samankzz/Week01)
-- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3
+- Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 --corrected link format--
 - Jocelyn -- [Week 1: Homework](https://github.com/jw6439/week1)
 - Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023)
+
+<!-- - Tres -- [Week 1: Emoji Playground](https://github.com/trespimentel/madl_week1) -->
