@@ -16,7 +16,7 @@
 - Levitia -- [Week02-Image Playground](https://github.com/lvtss/Week02-Lev-Levitia)
 - sam -- [Week02-Image Playground](https://github.com/samankzz/Week02--sam-)
 - Joann -- [Week 2: Image Playground](https://github.com/joannmyung/Week2_Image-Playground)
-- Angie -- [week 2 : Image](https://github.com/Angela-is-here/AppDev_ITP_Spring23/tree/main/Week2)
+- Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie)
 - Kota -- [Week 2: Image Playground](https://github.com/kotakuromaru/Week02-Kota)
 
 ## Week 01 Homework
