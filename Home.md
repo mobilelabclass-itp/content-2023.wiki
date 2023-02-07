@@ -12,6 +12,7 @@
 - Lydia -- [Week 2: Image Playground](https://github.com/lydia-lll/Week02-Lydia)
 - Alexsa -- [Week 2: Image Playground](https://github.com/ADT7577/Week-2---Alexsa)
 - Herui -- [Week 2: Image Playground](https://github.com/metadata0/Week02-Herui-Chen)
+- Bosung -- [Week02-Image Playground](https://github.com/bosunggg/MobileAppDevelopment_Week02)
 
 ## Week 01 Homework
 
