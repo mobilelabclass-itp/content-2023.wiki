@@ -6,7 +6,8 @@
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework)
 
 - Your Name -- [Title of homework](Link to your homework repo Week02-nickname)
-- Mingren -- [Week 2: Image Playground](https://github.com/MingrenFu/Week02-Mingren) -- debug --
+- Mingren -- [Week 2: Image Playground](https://github.com/MingrenFu/Week02-Mingren)
+- Lydia -- [Week 2: Image Playground](https://github.com/lydia-lll/Week02-Lydia)
 
 ## Week 01 Homework
 
