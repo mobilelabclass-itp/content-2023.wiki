@@ -3,7 +3,9 @@
 ## Week 02 Homework
 
 - create a repo for a Xcode playground that makes an 1024x1024 image
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/03_swiftui.md#homework)
+
+**Week 02 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week02-nickname)
 - Mingren -- [Week 2: Image Playground](https://github.com/MingrenFu/Week02-Mingren)
