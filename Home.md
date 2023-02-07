@@ -34,7 +34,7 @@
 - Herui -- [Week 1: Homework](https://github.com/metadata0/MoDev) Week01.playground day 1-3 -- array.append/remove/sorted multi-line string _review_ --
 - Jocelyn -- [Week 1: Homework](https://github.com/jw6439/week1) -- []todo --
 - Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023) --array for _do sleep_ _review_ --
-- neeti -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
+- Neeti -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 - Isaiah -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 - Alexsa -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 
