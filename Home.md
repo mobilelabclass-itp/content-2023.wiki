@@ -8,7 +8,7 @@
 - Your Name -- [Title of homework](Link to your homework repo Week02-nickname)
 - Mingren -- [Week 2: Image Playground](https://github.com/MingrenFu/Week02-Mingren)
 - Lydia -- [Week 2: Image Playground](https://github.com/lydia-lll/Week02-Lydia)
-- Alexsa -- [[Week 2: Image Playground]]((https://github.com/ADT7577/Week-2---Alexsa))
+- Alexsa -- [Week 2: Image Playground](https://github.com/ADT7577/Week-2---Alexsa)
 
 ## Week 01 Homework
 
