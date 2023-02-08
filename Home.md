@@ -3,7 +3,7 @@
 ## Week 03 Homework
 
 - complete any missing work OR: create your own multi-screen SwiftUI app
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/03_swiftui.md#homework)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/03_swiftui.md#homework-week03)
 
 **Week 03 Homework Links**
 
@@ -12,7 +12,7 @@
 ## Week 02 Homework
 
 - create a repo for a Xcode playground that makes an 1024x1024 image
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework-week02)
 
 **Week 02 Homework Links**
 
@@ -37,7 +37,7 @@
 
 - create a Xcode playground to explore emoji's and add it to your repo...
 - write any other comments/questions/issues on your wiki page
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/01_intro.md#homework)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/01_intro.md#homework-week01)
 
 **Week 01 Homework Links**
 
