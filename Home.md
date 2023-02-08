@@ -1,9 +1,18 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 03 Homework
+
+- complete any missing work OR: create your own multi-screen SwiftUI app
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/03_swiftui.md#homework)
+
+**Week 03 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week03-nickname)
+
 ## Week 02 Homework
 
 - create a repo for a Xcode playground that makes an 1024x1024 image
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/03_swiftui.md#homework)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/02_swift.md#homework)
 
 **Week 02 Homework Links**
 
@@ -19,6 +28,10 @@
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie)
 - Kota -- [Week 2: Image Playground](https://github.com/kotakuromaru/Week02-Kota)
 - Joanna -- [Week 2: Images Playground](https://github.com/naulli/Week02-Joanna)
+- Daniel -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
+- Isaiah -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
+- Jocelyn -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
+- Neeti -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
 
 ## Week 01 Homework
 
