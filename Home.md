@@ -56,7 +56,7 @@
 - Kota -- [Week 1: Emoji Playground](https://github.com/kotakuromaru/MoDev2023) --array for _do sleep_ _review_ --
 - Neeti -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
 - Isaiah -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
-- Alexsa -- [Title of homework](Link to your homework repo week01-nickname) -- []todo --
+- Alexsa -- [Week 1: Emoji Playground](https://github.com/ADT7577/Week-1--Alexsa.git)
 
 **notes**
 
