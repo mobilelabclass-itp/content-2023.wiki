@@ -28,7 +28,7 @@
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie)
 - Kota -- [Week 2: Image Playground](https://github.com/kotakuromaru/Week02-Kota)
 - Joanna -- [Week 2: Images Playground](https://github.com/naulli/Week02-Joanna)
-- Daniel -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
+- Daniel -- [Week 2: Image testing](https://github.com/DanNoblem/Week02-DanNoble)
 - Isaiah -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
 - Jocelyn -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
 - Neeti -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
