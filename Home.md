@@ -12,6 +12,7 @@
 - Sam -- [Pin_Map](https://github.com/samankzz/Week03)
 - Lydia -- [We split & Memorize](https://github.com/lydia-lll/Week03-Lydia)
 - Mingren -- [Week 3](https://github.com/MingrenFu/Week03-Mingren)
+- Daniel -- [Week 3 testing](https://github.com/DanNoblem/Week03-DanNoble)
 
 
 ## Week 02 Homework
