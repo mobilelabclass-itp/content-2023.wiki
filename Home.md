@@ -8,7 +8,7 @@
 **Week 03 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week03-nickname)
-- Bosung -- [Week03-Multi-Screen](https://github.com/bosunggg/Week-03-Bosung)
+- Bosung -- [Week03:Multi-Screen](https://github.com/bosunggg/Week-03-Bosung)
 
 ## Week 02 Homework
 
