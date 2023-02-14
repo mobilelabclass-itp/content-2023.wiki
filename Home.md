@@ -10,6 +10,7 @@
 - Your Name -- [Title of homework](Link to your homework repo Week03-nickname)
 - Bosung -- [Week03:Multi-Screen](https://github.com/bosunggg/Week-03-Bosung)
 - Sam -- [Pin_Map](https://github.com/samankzz/Week03)
+- Lydia -- [We split & Memorize](https://github.com/lydia-lll/Week03-Lydia)
 
 
 ## Week 02 Homework
