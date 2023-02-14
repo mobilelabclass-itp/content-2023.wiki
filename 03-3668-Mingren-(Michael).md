@@ -8,3 +8,6 @@ In terms of my plan, I'll be aiming to complete a section from both the Swift 5 
 
 ## Week 2
 I spent quite some time sharpening my programming skills with Swift over the past week. I continued with the [Swift 5 Essential Training](https://www.linkedin.com/learning/swift-5-essential-training) and [100 days of Swift UI](https://www.hackingwithswift.com/100/swiftui). I learned about parameters, arrays, and dictionaries methods from the tutorial. 
+
+## Week 3
+I learned about Application control flows over the past week. Specific topics include the use of an if-statement with a comparison operator, optional binding, switch statement, and guard statement. Overall, I felt comfortable with most of the materials. However, I felt I need a little more time to dive deeper into the switch statement as that is something I felt struggled to remember when I watched the tutorial video.
