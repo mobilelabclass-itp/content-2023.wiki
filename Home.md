@@ -7,7 +7,7 @@
 
 **Week 05 Homework Links**
 
-- Your Name -- [Title of homework](Link to your homework repo Week04-nickname)
+- Your Name -- [Title of homework](Link to your homework repo Week05-nickname)
 
 ## Week 04 Homework
 
