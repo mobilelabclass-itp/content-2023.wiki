@@ -1,5 +1,14 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 0054 Homework
+
+- incorporate one of the class demos into your navigation app
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/05_data.md#homework-week05)
+
+**Week 05 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week04-nickname)
+
 ## Week 04 Homework
 
 - create your own multi-screen SwiftUI app that incorporates time and/or audio playback
