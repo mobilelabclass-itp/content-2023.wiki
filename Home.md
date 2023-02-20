@@ -1,6 +1,6 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
-## Week 0054 Homework
+## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/05_data.md#homework-week05)
