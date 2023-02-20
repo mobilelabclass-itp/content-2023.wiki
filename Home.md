@@ -1,5 +1,14 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 04 Homework
+
+- create your own multi-screen SwiftUI app that incorporates time and/or audio playback
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/04_swiftui.md#homework-week04)
+
+**Week 04 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week04-nickname)
+
 ## Week 03 Homework
 
 - complete any missing work OR: create your own multi-screen SwiftUI app
@@ -13,7 +22,6 @@
 - Lydia -- [We split & Memorize](https://github.com/lydia-lll/Week03-Lydia)
 - Mingren -- [Week 3](https://github.com/MingrenFu/Week03-Mingren)
 - Daniel -- [Week 3 testing](https://github.com/DanNoblem/Week03-DanNoble)
-
 
 ## Week 02 Homework
 
