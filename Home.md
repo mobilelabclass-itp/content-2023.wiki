@@ -22,6 +22,7 @@
 - Lydia -- [Week 04: Multi-Screen Audio](https://github.com/lydia-lll/week04_Lydia)
 - Joann -- [Week 04](https://github.com/joannmyung/MobileApp)
 - Sam -- [multi screen audio](https://github.com/samankzz/week04)
+- Daniel -- [Week 04 sound testing](https://github.com/DanNoblem/Week04-DanNoble)
 
 ## Week 03 Homework
 
