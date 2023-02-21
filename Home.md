@@ -55,7 +55,7 @@
 - Daniel -- [Week 2: Image testing](https://github.com/DanNoblem/Week02-DanNoble)
 - Isaiah -- [Week 2: Image Playground](Link to your homework repo Week02-nickname) -- []todo --
 - Jocelyn -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
-- Neeti -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
+- Neeti -- [Week 2: Image Vectors](https://github.com/neeti-s/Week2-Neeti)
 
 ## Week 01 Homework
 
