@@ -31,7 +31,7 @@
 - Lydia -- [We split & Memorize](https://github.com/lydia-lll/Week03-Lydia)
 - Mingren -- [Week 3](https://github.com/MingrenFu/Week03-Mingren)
 - Daniel -- [Week 3 testing](https://github.com/DanNoblem/Week03-DanNoble)
-- Alexsa -- [Week 3] [https://github.com/ADT7577/Week-3---Alexsa.git](Week 3)
+- Alexsa -- [Week 3]([https://github.com/ADT7577/Week-3---Alexsa.git)
 
 ## Week 02 Homework
 
