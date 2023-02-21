@@ -21,6 +21,7 @@
 - Bosung --[Week 04: Music Player](https://github.com/bosunggg/Week04-Bosung)
 - Lydia -- [Week 04: Multi-Screen Audio](https://github.com/lydia-lll/week04_Lydia)
 - Joann -- [Week 04](https://github.com/joannmyung/MobileApp)
+- Sam -- [multi screen audio](https://github.com/samankzz/week04)
 
 ## Week 03 Homework
 
