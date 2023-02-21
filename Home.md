@@ -38,6 +38,7 @@
 - Mingren -- [Week 3](https://github.com/MingrenFu/Week03-Mingren)
 - Daniel -- [Week 3 testing](https://github.com/DanNoblem/Week03-DanNoble)
 - Alexsa -- [Week 3](https://github.com/ADT7577/Week-3---Alexsa.git)
+-Jocelyn- [Week 3] (https://github.com/jw6439/Week-3-jht/tree/main/homeowrk.xcodeproj)
 
 ## Week 02 Homework
 
