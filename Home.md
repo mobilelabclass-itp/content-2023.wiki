@@ -18,6 +18,7 @@
 
 - Your Name -- [Title of homework](Link to your homework repo Week04-nickname)
 - Mingren -- [Week 4: Multi-Screen App (Music Player)](https://github.com/MingrenFu/Week04-Mingren)
+- Bosung --[Week 04: Music Player](https://github.com/bosunggg/Week04-Bosung)
 
 ## Week 03 Homework
 
