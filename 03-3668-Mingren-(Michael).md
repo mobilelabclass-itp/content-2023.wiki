@@ -11,3 +11,6 @@ I spent quite some time sharpening my programming skills with Swift over the pas
 
 ## Week 3
 I learned about Application control flows over the past week. Specific topics include the use of an if-statement with a comparison operator, optional binding, switch statement, and guard statement. Overall, I felt comfortable with most of the materials. However, I felt I need a little more time to dive deeper into the switch statement as that is something I felt struggled to remember when I watched the tutorial video.
+
+## Week 4 
+I learned a lot while working on my first Multi-screen app this week. Although I’ve encountered multiple challenges along the way, it was definitely worth it. I managed to create a simple music player app with three main tabs at the bottom navigation bar. 
