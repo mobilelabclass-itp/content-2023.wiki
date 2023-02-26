@@ -23,6 +23,7 @@
 - Joann -- [Week 04](https://github.com/joannmyung/MobileApp)
 - Sam -- [multi screen audio](https://github.com/samankzz/week04)
 - Daniel -- [Week 04 sound testing](https://github.com/DanNoblem/Week04-DanNoble)
+- Levitia -- [Week 04: Sounds of Colour](https://github.com/lvtss/Week04-Lev)
 
 ## Week 03 Homework
 
