@@ -17,13 +17,13 @@
 **Week 04 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week04-nickname)
-- Mingren -- [Week 4: Multi-Screen App (Music Player)](https://github.com/MingrenFu/Week04-Mingren)
-- Bosung --[Week 04: Music Player](https://github.com/bosunggg/Week04-Bosung)
-- Lydia -- [Week 04: Multi-Screen Audio](https://github.com/lydia-lll/week04_Lydia)
-- Joann -- [Week 04](https://github.com/joannmyung/MobileApp)
-- Sam -- [multi screen audio](https://github.com/samankzz/week04)
-- Daniel -- [Week 04 sound testing](https://github.com/DanNoblem/Week04-DanNoble)
-- Levitia -- [Week 04: Sounds of Colour](https://github.com/lvtss/Week04-Lev)
+- Mingren -- [Week 4: Multi-Screen App (Music Player)](https://github.com/MingrenFu/Week04-Mingren) -- only one sound file used --
+- Bosung --[Week 04: Music Player](https://github.com/bosunggg/Week04-Bosung) -- files missing --
+- Lydia -- [Week 04: Multi-Screen Audio](https://github.com/lydia-lll/week04_Lydia) -- start of card game --
+- Joann -- [Week 04](https://github.com/joannmyung/MobileApp) -- no audio stop --
+- Sam -- [multi screen audio](https://github.com/samankzz/week04) -- first audio does not play --
+- Daniel -- [Week 04 sound testing](https://github.com/DanNoblem/Week04-DanNoble) -- no audio --
+- Levitia -- [Week 04: Sounds of Colour](https://github.com/lvtss/Week04-Lev) -- audio does not stop --
 
 ## Week 03 Homework
 
