@@ -15,6 +15,7 @@
 - Herui -- [Music Player attempt WIP](https://github.com/metadata0/Week05-Herui-Chen)
 - Joann -- [Navigation with audio](https://github.com/joannmyung/Week5/tree/main)
 - Daniel -- [Audio from web](https://github.com/DanNoblem/Week05-DanNoble)
+- Alexsa -- [Book Bum App](https://github.com/ADT7577/Week-5--Alexsa.git) -- Still working on basics. Working on navigation.
 
 ## Week 04 Homework
 
