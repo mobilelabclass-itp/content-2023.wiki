@@ -9,6 +9,7 @@
 
 - Your Name -- [Title of homework](Link to your homework repo Week05-nickname)
 - Lydia -- [ARkit&Audio](https://github.com/lydia-lll/Week05_Lydia)
+- Angie -- [Simple Game](https://github.com/Angela-is-here/AppDev_ITP_Spring23/tree/main/SimpleGame) -- still catching up with class code
 
 ## Week 04 Homework
 
