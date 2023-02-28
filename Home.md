@@ -16,6 +16,7 @@
 - Joann -- [Navigation with audio](https://github.com/joannmyung/Week5/tree/main)
 - Daniel -- [Audio from web](https://github.com/DanNoblem/Week05-DanNoble)
 - Alexsa -- [Book Bum App](https://github.com/ADT7577/Week-5--Alexsa.git) -- Still working on basics. Working on navigation.
+- Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 
 ## Week 04 Homework
 
@@ -33,7 +34,7 @@
 - Daniel -- [Week 04 sound testing](https://github.com/DanNoblem/Week04-DanNoble) -- no audio --
 - Levitia -- [(Updated - Stop Button Added) Week 04: The Sounds of Colour](https://github.com/lvtss/Week04-Lev) -- audio stop added --
 - Alexsa -- [Week 04] [Week 04 ](https://github.com/ADT7577/Week-4---Alexsa.git)-- Added Jingle to the previous App--
-
+- Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 ## Week 03 Homework
 
 - complete any missing work OR: create your own multi-screen SwiftUI app
