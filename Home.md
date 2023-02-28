@@ -23,7 +23,7 @@
 - Joann -- [Week 04](https://github.com/joannmyung/MobileApp) -- no audio stop --
 - Sam -- [multi screen audio](https://github.com/samankzz/week04) -- first audio does not play --
 - Daniel -- [Week 04 sound testing](https://github.com/DanNoblem/Week04-DanNoble) -- no audio --
-- Levitia -- [(Updated - Stop Button Added) Week 04: The Sounds of Colour](https://github.com/lvtss/Week04-Lev) -- audio stops --
+- Levitia -- [(Updated - Stop Button Added) Week 04: The Sounds of Colour](https://github.com/lvtss/Week04-Lev) -- audio stop added --
 
 ## Week 03 Homework
 
