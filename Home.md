@@ -14,6 +14,7 @@
 - Bosung -- [Navigation](https://github.com/bosunggg/Week05-Bosung)
 - Herui -- [Music Player attempt WIP](https://github.com/metadata0/Week05-Herui-Chen)
 - Joann -- [Navigation with audio](https://github.com/joannmyung/Week5/tree/main)
+- Daniel -- [Audio from web](https://github.com/DanNoblem/Week05-DanNoble)
 
 ## Week 04 Homework
 
