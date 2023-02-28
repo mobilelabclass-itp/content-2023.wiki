@@ -11,6 +11,7 @@
 - Lydia -- [ARkit&Audio](https://github.com/lydia-lll/Week05_Lydia)
 - Angie -- [Simple Game](https://github.com/Angela-is-here/AppDev_ITP_Spring23/tree/main/SimpleGame) -- still catching up with class code
 - Mingren -- [Music Player 2.0](https://github.com/MingrenFu/Week05-Mingren)
+- Bosung -- [Navigation](https://github.com/bosunggg/Week05-Bosung)
 
 ## Week 04 Homework
 
