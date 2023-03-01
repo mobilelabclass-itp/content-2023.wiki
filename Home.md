@@ -5,6 +5,10 @@
 - consider one of the options presented for saving data and add to your app
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/06_data.md#homework-week06)
 
+**Week 06 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
