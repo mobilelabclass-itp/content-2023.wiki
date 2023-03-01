@@ -1,5 +1,10 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 06 Homework
+
+- consider one of the options presented for saving data and add to your app
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/06_data.md#homework-week06)
+
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
@@ -35,6 +40,7 @@
 - Levitia -- [(Updated - Stop Button Added) Week 04: The Sounds of Colour](https://github.com/lvtss/Week04-Lev) -- audio stop added --
 - Alexsa -- [Week 04] [Week 04 ](https://github.com/ADT7577/Week-4---Alexsa.git)-- Added Jingle to the previous App--
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
+
 ## Week 03 Homework
 
 - complete any missing work OR: create your own multi-screen SwiftUI app
