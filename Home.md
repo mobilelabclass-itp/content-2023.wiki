@@ -8,6 +8,7 @@
 **Week 06 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+- Angie -- [Navigation](https://github.com/Angela-is-here/Week06_Angie)
 
 ## Week 05 Homework
 
