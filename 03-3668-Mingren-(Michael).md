@@ -14,3 +14,9 @@ I learned about Application control flows over the past week. Specific topics in
 
 ## Week 4 
 I learned a lot while working on my first Multi-screen app this week. Although I’ve encountered multiple challenges along the way, it was definitely worth it. I managed to create a simple music player app with three main tabs at the bottom navigation bar. In terms of the next steps, I would try to make the audio slider dynamic and add additional control options (such as forward and backward) for users to skip between tracks.
+
+## Week 5
+I experimented with different functionalities and was able to add a search page to my app this week. On the search page, users can find their favorite music genre by simply typing the keywords into the search field. However, I experienced some technical difficulties when I tried to combine the different pages together.
+
+## Week 6
+This week, I managed to incorporate some animations into the app...
