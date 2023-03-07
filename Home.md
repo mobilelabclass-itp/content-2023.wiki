@@ -10,7 +10,7 @@
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
 - Angie -- [Navigation](https://github.com/Angela-is-here/Week06_Angie) -- slooooowwwly getting it
 - Mingren -- [Music Player 3.0](https://github.com/MingrenFu/Week06-Mingren)
-- Lydia -- [ARkit & Music Recorder *crashed](https://github.com/lydia-lll/Week06_Lydia)
+- Lydia -- [ARkit & Music Recorder](https://github.com/lydia-lll/Week06_Lydia) *crashed
 
 ## Week 05 Homework
 
