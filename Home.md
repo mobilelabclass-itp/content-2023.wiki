@@ -12,7 +12,7 @@
 - Mingren -- [Music Player 3.0](https://github.com/MingrenFu/Week06-Mingren)
 - Lydia -- [ARkit & Music Recorder](https://github.com/lydia-lll/Week06_Lydia) *crashed/now fixed!
 - Herui -- [Audio player continued](https://github.com/metadata0/Week06)
-- Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) *still handling some image-related issues
+- Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) *still troubleshooting some image-related issues
 
 ## Week 05 Homework
 
