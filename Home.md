@@ -1,5 +1,15 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 07 Homework
+
+- Create a photo manipulation app
+  - you can base it on one of the resources presented in class
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/06_data.md#homework-week07)
+
+**Week 07 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+
 ## Week 06 Homework
 
 - consider one of the options presented for saving data and add to your app
@@ -10,9 +20,9 @@
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
 - Angie -- [Navigation](https://github.com/Angela-is-here/Week06_Angie) -- slooooowwwly getting it
 - Mingren -- [Music Player 3.0](https://github.com/MingrenFu/Week06-Mingren)
-- Lydia -- [ARkit & Music Recorder](https://github.com/lydia-lll/Week06_Lydia) *crashed/now fixed!
+- Lydia -- [ARkit & Music Recorder](https://github.com/lydia-lll/Week06_Lydia) \*crashed/now fixed!
 - Herui -- [Audio player continued](https://github.com/metadata0/Week06)
-- Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) *still troubleshooting some image-related issues
+- Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) \*still troubleshooting some image-related issues
 
 ## Week 05 Homework
 
@@ -33,6 +43,7 @@
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Levitia -- [Heart Pulsing Demo](https://github.com/lvtss/Week-05---Lev)
 - Sam -- [Current_loc](https://github.com/samankzz/Week05)
+
 ## Week 04 Homework
 
 - create your own multi-screen SwiftUI app that incorporates time and/or audio playback
