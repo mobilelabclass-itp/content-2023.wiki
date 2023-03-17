@@ -4,7 +4,7 @@
 
 - Create a photo manipulation app
   - you can base it on one of the resources presented in class
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/06_data.md#homework-week07)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/07_photo.md#homework-week07)
 
 **Week 07 Homework Links**
 
