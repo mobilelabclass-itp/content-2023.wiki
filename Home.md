@@ -23,6 +23,7 @@
 - Lydia -- [ARkit & Music Recorder](https://github.com/lydia-lll/Week06_Lydia) \*crashed/now fixed!
 - Herui -- [Audio player continued](https://github.com/metadata0/Week06)
 - Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) \*still troubleshooting some image-related issues
+- Sam -- [EDA signal recording](https://github.com/samankzz/week06) 
 
 ## Week 05 Homework
 
