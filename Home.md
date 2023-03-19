@@ -42,7 +42,7 @@
 - Alexsa -- [Book Bum App](https://github.com/ADT7577/Week-5--Alexsa.git) -- Still working on basics. Working on navigation.
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Levitia -- [Heart Pulsing Demo](https://github.com/lvtss/Week-05---Lev)
-- Sam -- [Current_loc](https://github.com/samankzz/Week05)
+- Sam -- [Timer and loop counter](https://github.com/samankzz/Week05)
 
 ## Week 04 Homework
 
