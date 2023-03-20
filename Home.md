@@ -101,7 +101,7 @@
 - Kota -- [Week 2: Image Playground](https://github.com/kotakuromaru/Week02-Kota)
 - Joanna -- [Week 2: Images Playground](https://github.com/naulli/Week02-Joanna)
 - Daniel -- [Week 2: Image testing](https://github.com/DanNoblem/Week02-DanNoble)
-- Isaiah -- [Week 2: Image Playground](Link to your homework repo Week02-nickname) -- []todo --
+- Isaiah -- [Week 2: Image Playground](https://github.com/Isaiah-Bayas/week2-image)
 - Jocelyn -- [Title of homework](Link to your homework repo Week02-nickname) -- []todo --
 - Neeti -- [Week 2: Image Vectors](https://github.com/neeti-s/Week2-Neeti)
 
