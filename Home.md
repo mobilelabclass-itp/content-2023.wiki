@@ -9,6 +9,7 @@
 **Week 07 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+- Sam -- [Different Instafilters](https://github.com/samankzz/week07)
 
 ## Week 06 Homework
 
