@@ -13,6 +13,7 @@
 - Kota -- [Image Select](https://github.com/kotakuromaru/Week06-Kota)
 - Levitia -- [Photo Filters](https://github.com/lvtss/Week-07-Lev)
 - Bosung -- [Photo Filters Demo](https://github.com/bosunggg/Week07-Bosung)
+- Mingren -- [Photo Editing App](https://github.com/MingrenFu/Week07-Mingren)
 
 ## Week 06 Homework
 
