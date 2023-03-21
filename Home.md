@@ -11,6 +11,7 @@
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
 - Sam -- [Different Instafilters](https://github.com/samankzz/week07)
 - Kota -- [Image Select](https://github.com/kotakuromaru/Week06-Kota)
+- Levitia -- [Photo Filters](https://github.com/lvtss/Week-07-Lev)
 
 ## Week 06 Homework
 
