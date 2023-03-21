@@ -14,6 +14,8 @@
 - Levitia -- [Photo Filters](https://github.com/lvtss/Week-07-Lev)
 - Bosung -- [Photo Filters Demo](https://github.com/bosunggg/Week07-Bosung)
 - Mingren -- [Photo Editing App](https://github.com/MingrenFu/Week07-Mingren)
+- Herui -- [image slideshow WIP](https://github.com/metadata0/Week07)
+
 
 ## Week 06 Homework
 
