@@ -50,6 +50,7 @@
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Levitia -- [Heart Pulsing Demo](https://github.com/lvtss/Week-05---Lev)
 - Sam -- [Timer and loop counter](https://github.com/samankzz/Week05)
+- Angie -- [Time-based Animation](https://github.com/Angela-is-here/Week06_Angie) -- used old syntax to understand the code better
 
 ## Week 04 Homework
 
