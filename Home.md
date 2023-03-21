@@ -40,7 +40,7 @@
 
 - Your Name -- [Title of homework](Link to your homework repo Week05-nickname)
 - Lydia -- [ARkit&Audio](https://github.com/lydia-lll/Week05_Lydia)
-- Angie -- [Simple Game](https://github.com/Angela-is-here/AppDev_ITP_Spring23/tree/main/SimpleGame) -- still catching up with class code
+- Angie -- [Simple Game](https://github.com/Angela-is-here/AppDev_ITP_Spring23/tree/main/SimpleGame) -- still catching up with class code, elaborated week4
 - Mingren -- [Music Player 2.0](https://github.com/MingrenFu/Week05-Mingren)
 - Bosung -- [Navigation](https://github.com/bosunggg/Week05-Bosung)
 - Herui -- [Music Player attempt WIP](https://github.com/metadata0/Week05-Herui-Chen)
