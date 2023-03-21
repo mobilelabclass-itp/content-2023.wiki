@@ -50,7 +50,6 @@
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Levitia -- [Heart Pulsing Demo](https://github.com/lvtss/Week-05---Lev)
 - Sam -- [Timer and loop counter](https://github.com/samankzz/Week05)
-- Angie -- [Time-based Animation](https://github.com/Angela-is-here/Week06_Angie) -- used old syntax to understand the code better
 
 ## Week 04 Homework
 
@@ -70,6 +69,7 @@
 - Alexsa -- [Week 04] [Week 04 ](https://github.com/ADT7577/Week-4---Alexsa.git)-- Added Jingle to the previous App--
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Herui -- [Week04:Multi-Screen](https://github.com/metadata0/Week04) -- trying to figure out how to set number to class --
+- Angie -- [Time-based Animation](https://github.com/Angela-is-here/Week06_Angie) -- used old syntax to understand the code better
 
 
 ## Week 03 Homework
@@ -88,6 +88,7 @@
 - Alexsa -- [Week 3](https://github.com/ADT7577/Week-3---Alexsa.git)
 - Jocelyn -- [Week 3](https://github.com/jw6439/Week-3-jht/tree/main/homeowrk.xcodeproj)
 - Levitia -- [Week 3](https://github.com/lvtss/Week03-Levitia) -- custom fonts --
+- Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie) --completed week2--
 
 
 ## Week 02 Homework
