@@ -16,6 +16,7 @@
 - Mingren -- [Photo Editing App](https://github.com/MingrenFu/Week07-Mingren)
 - Herui -- [image slideshow WIP](https://github.com/metadata0/Week07)
 - Lydia -- [Face Mesh & Emoji](https://github.com/lydia-lll/Week07_Lydia) **can't build it on my device
+- Joann -- [Photo Filter](https://github.com/joannmyung/Week7--ImageFilter.git)
 
 
 ## Week 06 Homework
