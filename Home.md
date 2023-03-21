@@ -12,6 +12,7 @@
 - Sam -- [Different Instafilters](https://github.com/samankzz/week07)
 - Kota -- [Image Select](https://github.com/kotakuromaru/Week06-Kota)
 - Levitia -- [Photo Filters](https://github.com/lvtss/Week-07-Lev)
+- Bosung -- [Photo Filters Demo](https://github.com/bosunggg/Week07-Bosung)
 
 ## Week 06 Homework
 
