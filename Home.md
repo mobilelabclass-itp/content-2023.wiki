@@ -33,6 +33,7 @@
 - Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) \*still troubleshooting some image-related issues
 - Sam -- [EDA signal recording](https://github.com/samankzz/week06) 
 - Kota -- [Audio Player](https://github.com/kotakuromaru/Week06-Kota)
+
 -Joann -- [iDine](https://github.com/joannmyung/Week6-iDIne.git)]
 
 ## Week 05 Homework
