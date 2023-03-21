@@ -10,6 +10,7 @@
 
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
 - Sam -- [Different Instafilters](https://github.com/samankzz/week07)
+- Kota -- [Image Select](https://github.com/kotakuromaru/Week06-Kota)
 
 ## Week 06 Homework
 
@@ -25,6 +26,7 @@
 - Herui -- [Audio player continued](https://github.com/metadata0/Week06)
 - Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) \*still troubleshooting some image-related issues
 - Sam -- [EDA signal recording](https://github.com/samankzz/week06) 
+- Kota -- [Audio Player](https://github.com/kotakuromaru/Week06-Kota)
 
 ## Week 05 Homework
 
