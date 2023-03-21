@@ -63,6 +63,8 @@
 - Levitia -- [(Updated - Stop Button Added) Week 04: The Sounds of Colour](https://github.com/lvtss/Week04-Lev) -- audio stop added --
 - Alexsa -- [Week 04] [Week 04 ](https://github.com/ADT7577/Week-4---Alexsa.git)-- Added Jingle to the previous App--
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
+- Herui -- [Week04:Multi-Screen](https://github.com/metadata0/Week04) -- trying to figure out how to set number to class --
+
 
 ## Week 03 Homework
 
@@ -80,6 +82,7 @@
 - Alexsa -- [Week 3](https://github.com/ADT7577/Week-3---Alexsa.git)
 - Jocelyn -- [Week 3](https://github.com/jw6439/Week-3-jht/tree/main/homeowrk.xcodeproj)
 - Levitia -- [Week 3](https://github.com/lvtss/Week03-Levitia) -- custom fonts --
+
 
 ## Week 02 Homework
 
