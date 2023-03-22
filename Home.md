@@ -4,7 +4,7 @@
 
 - Create a video manipulation app
   - you can base it on one of the resources presented in class
-- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/08_video.md#homework-week07)
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/08_video.md#homework-week08)
 
 **Week 08 Homework Links**
 
@@ -25,9 +25,8 @@
 - Bosung -- [Photo Filters Demo](https://github.com/bosunggg/Week07-Bosung)
 - Mingren -- [Photo Editing App](https://github.com/MingrenFu/Week07-Mingren)
 - Herui -- [image slideshow WIP](https://github.com/metadata0/Week07)
-- Lydia -- [Face Mesh & Emoji](https://github.com/lydia-lll/Week07_Lydia) **can't build it on my device
+- Lydia -- [Face Mesh & Emoji](https://github.com/lydia-lll/Week07_Lydia) \*\*can't build it on my device
 - Joann -- [Photo Filter](https://github.com/joannmyung/Week7--ImageFilter.git)
-
 
 ## Week 06 Homework
 
