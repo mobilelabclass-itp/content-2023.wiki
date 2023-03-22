@@ -1,5 +1,15 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 08 Homework
+
+- Create a video manipulation app
+  - you can base it on one of the resources presented in class
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/08_video.md#homework-week07)
+
+**Week 08 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+
 ## Week 07 Homework
 
 - Create a photo manipulation app
@@ -32,7 +42,7 @@
 - Lydia -- [ARkit & Music Recorder](https://github.com/lydia-lll/Week06_Lydia) \*crashed/now fixed!
 - Herui -- [Audio player continued](https://github.com/metadata0/Week06)
 - Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) \*still troubleshooting some image-related issues
-- Sam -- [EDA signal recording](https://github.com/samankzz/week06) 
+- Sam -- [EDA signal recording](https://github.com/samankzz/week06)
 - Kota -- [Audio Player](https://github.com/kotakuromaru/Week06-Kota)
 - Alexsa - [Week 6](https://github.com/ADT7577/Week-6---Alexsa)
 
@@ -78,7 +88,6 @@
 - Herui -- [Week04:Multi-Screen](https://github.com/metadata0/Week04) -- trying to figure out how to set number to class --
 - Angie -- [Time-based Animation](https://github.com/Angela-is-here/Week06_Angie) -- used old syntax to understand the code better
 
-
 ## Week 03 Homework
 
 - complete any missing work OR: create your own multi-screen SwiftUI app
@@ -96,7 +105,6 @@
 - Jocelyn -- [Week 3](https://github.com/jw6439/Week-3-jht/tree/main/homeowrk.xcodeproj)
 - Levitia -- [Week 3](https://github.com/lvtss/Week03-Levitia) -- custom fonts --
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie) --completed week2--
-
 
 ## Week 02 Homework
 
