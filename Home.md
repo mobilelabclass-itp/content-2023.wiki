@@ -45,6 +45,8 @@
 - Kota -- [Audio Player](https://github.com/kotakuromaru/Week06-Kota)
 - Alexsa - [Week 6](https://github.com/ADT7577/Week-6---Alexsa)
 - Joann -- [iDine](https://github.com/joannmyung/Week6-iDIne.git)
+- Isaiah -- [Week 6: Local Data, Swift UI](https://github.com/Isaiah-Bayas/week6-local-data-swift-ui) --work in progress--
+
 
 ## Week 05 Homework
 
@@ -65,6 +67,8 @@
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Levitia -- [Heart Pulsing Demo](https://github.com/lvtss/Week-05---Lev)
 - Sam -- [Timer and loop counter](https://github.com/samankzz/Week05)
+- Isaiah -- [Week 5: Local Data, Sensors](https://github.com/Isaiah-Bayas/week5-local-data-sensors) --work in progress--
+
 
 ## Week 04 Homework
 
@@ -85,6 +89,8 @@
 - Jocelyn Wang -- [Audio](Still working on basics. Working on navigation.
 - Herui -- [Week04:Multi-Screen](https://github.com/metadata0/Week04) -- trying to figure out how to set number to class --
 - Angie -- [Time-based Animation](https://github.com/Angela-is-here/Week06_Angie) -- used old syntax to understand the code better
+- Isaiah -- [Week 4: Swift UI, Audio](https://github.com/Isaiah-Bayas/week4-swift-ui-audio) --work in progress--
+
 
 ## Week 03 Homework
 
@@ -103,6 +109,7 @@
 - Jocelyn -- [Week 3](https://github.com/jw6439/Week-3-jht/tree/main/homeowrk.xcodeproj)
 - Levitia -- [Week 3](https://github.com/lvtss/Week03-Levitia) -- custom fonts --
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie) --completed week2--
+- Isaiah -- [Week3: Swift UI, Images](https://github.com/Isaiah-Bayas/week3-swift-ui-images) --work in progress--
 
 ## Week 02 Homework
 
