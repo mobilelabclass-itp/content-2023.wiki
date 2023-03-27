@@ -44,7 +44,7 @@
 - Levitia -- [Travel app](https://github.com/lvtss/Week06-Lev) \*still troubleshooting some image-related issues
 - Sam -- [EDA signal recording](https://github.com/samankzz/week06)
 - Kota -- [Audio Player](https://github.com/kotakuromaru/Week06-Kota)
-- Alexsa - [Week 6](https://github.com/ADT7577/Week-6---Alexsa)
+- Alexsa - [Week 6](https://github.com/ADT7577/Week-6---Alexsa) \*Adding users, and then allowing photo uploads.
 - Joann -- [iDine](https://github.com/joannmyung/Week6-iDIne.git)
 - Isaiah -- [Week 6: Local Data, Swift UI](https://github.com/Isaiah-Bayas/week6-local-data-swift-ui) --work in progress--
 
