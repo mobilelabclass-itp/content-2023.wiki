@@ -9,6 +9,7 @@
 **Week 08 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+- Sam -- [Video_edit](https://github.com/samankzz/Week08)
 
 ## Week 07 Homework
 
