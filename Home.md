@@ -28,7 +28,7 @@
 - Herui -- [image slideshow WIP](https://github.com/metadata0/Week07)
 - Lydia -- [Face Mesh & Emoji](https://github.com/lydia-lll/Week07_Lydia) \*\*can't build it on my device
 - Joann -- [Photo Filter](https://github.com/joannmyung/Week7--ImageFilter.git)
-- Alexsa --(https://github.com/ADT7577/Week-7---Alexsa.git)
+- Alexsa -- [Week 7](https://github.com/ADT7577/Week-7---Alexsa.git)
 
 ## Week 06 Homework
 
