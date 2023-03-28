@@ -32,6 +32,7 @@
 - Joann -- [Photo Filter](https://github.com/joannmyung/Week7--ImageFilter.git)
 - Alexsa -- [Week 7](https://github.com/ADT7577/Week-7---Alexsa.git)
 - Neeti -- [Week 7] --todo--
+- Angie -- [Week7](https://github.com/Angela-is-here/AppDev_Week7) Using Class Code
 
 
 ## Week 06 Homework
