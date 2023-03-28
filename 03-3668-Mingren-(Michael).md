@@ -19,4 +19,10 @@ I learned a lot while working on my first Multi-screen app this week. Although I
 I experimented with different functionalities and was able to add a search page to my app this week. On the search page, users can find their favorite music genre by simply typing the keywords into the search field. However, I experienced some technical difficulties when I tried to combine the different pages together.
 
 ## Week 6
-This week, I managed to incorporate some animations into the app...
+This week, I managed to incorporate some animations into the app. In this version, I've added some vertical bars to the app interface. The animation of the vertical bars will automatically start when the music play. Although I initially encountered some challenges when it came to controlling the position of the animation, I eventually resolved the issue by using the position() function to specify the x and y coordinates of elements.
+
+## Week 7
+I learned the use of switch statements over the past week. By using the switch statement, I was able to build a photo manipulation app for people to select various filters on the home page. Once the users select a filter, they can choose an image from the photo library and apply their desired effects using the slider at the bottom. There's also a "Save" button for them to download the edited version of the image.
+
+## Week 8
+I spent quite some time learning about outlineGroup over the past week. 
