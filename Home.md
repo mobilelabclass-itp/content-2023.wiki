@@ -10,6 +10,7 @@
 
 - Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
 - Sam -- [Video_edit](https://github.com/samankzz/Week08)
+- Kota -- [Video Manipulate](https://github.com/kotakuromaru/Week06-Kota.git)
 
 ## Week 07 Homework
 
