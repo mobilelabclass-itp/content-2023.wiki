@@ -29,6 +29,8 @@
 - Lydia -- [Face Mesh & Emoji](https://github.com/lydia-lll/Week07_Lydia) \*\*can't build it on my device
 - Joann -- [Photo Filter](https://github.com/joannmyung/Week7--ImageFilter.git)
 - Alexsa -- [Week 7](https://github.com/ADT7577/Week-7---Alexsa.git)
+- Neeti -- [Week 7] --todo--
+
 
 ## Week 06 Homework
 
@@ -48,6 +50,7 @@
 - Alexsa - [Week 6](https://github.com/ADT7577/Week-6---Alexsa) \*Adding users, and then allowing photo uploads.
 - Joann -- [iDine](https://github.com/joannmyung/Week6-iDIne.git)
 - Isaiah -- [Week 6: Local Data, Swift UI](https://github.com/Isaiah-Bayas/week6-local-data-swift-ui) --work in progress--
+- Neeti -- [Week 6] --todo--
 
 
 ## Week 05 Homework
@@ -70,6 +73,8 @@
 - Levitia -- [Heart Pulsing Demo](https://github.com/lvtss/Week-05---Lev)
 - Sam -- [Timer and loop counter](https://github.com/samankzz/Week05)
 - Isaiah -- [Week 5: Local Data, Sensors](https://github.com/Isaiah-Bayas/week5-local-data-sensors) --work in progress--
+- Neeti -- [Week 5] --todo--
+
 
 
 ## Week 04 Homework
@@ -92,6 +97,7 @@
 - Herui -- [Week04:Multi-Screen](https://github.com/metadata0/Week04) -- trying to figure out how to set number to class --
 - Angie -- [Time-based Animation](https://github.com/Angela-is-here/Week06_Angie) -- used old syntax to understand the code better
 - Isaiah -- [Week 4: Swift UI, Audio](https://github.com/Isaiah-Bayas/week4-swift-ui-audio) --work in progress--
+- Neeti -- [Week 4](https://github.com/neeti-s/Week4-Neeti) --todo--
 
 
 ## Week 03 Homework
@@ -112,6 +118,7 @@
 - Levitia -- [Week 3](https://github.com/lvtss/Week03-Levitia) -- custom fonts --
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie) --completed week2--
 - Isaiah -- [Week3: Swift UI, Images](https://github.com/Isaiah-Bayas/week3-swift-ui-images) --work in progress--
+- Neeti  -- [Week 3](https://github.com/neeti-s/Week3-Neeti) --todo--
 
 ## Week 02 Homework
 
