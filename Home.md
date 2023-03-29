@@ -1,5 +1,12 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 09 Homework
+
+- Maps or Firebase
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/09_multi.md#homework-week09)
+
+**Week 08 Homework Links**
+
 ## Week 08 Homework
 
 - Create a video manipulation app
@@ -12,7 +19,7 @@
 - Sam -- [Video_edit](https://github.com/samankzz/Week08)
 - Kota -- [Video Manipulate](https://github.com/kotakuromaru/Week06-Kota.git)
 - Mingren -- [Week 8](https://github.com/MingrenFu/Week08-Mingren)
-- Bosung -- [Video Manipulate](https://github.com/bosunggg/Week08-Bosung) 
+- Bosung -- [Video Manipulate](https://github.com/bosunggg/Week08-Bosung)
 
 ## Week 07 Homework
 
@@ -35,7 +42,6 @@
 - Neeti -- [Week 7] --todo--
 - Angie -- [Week7](https://github.com/Angela-is-here/AppDev_Week7) Using Class Code
 
-
 ## Week 06 Homework
 
 - consider one of the options presented for saving data and add to your app
@@ -55,7 +61,6 @@
 - Joann -- [iDine](https://github.com/joannmyung/Week6-iDIne.git)
 - Isaiah -- [Week 6: Local Data, Swift UI](https://github.com/Isaiah-Bayas/week6-local-data-swift-ui) --work in progress--
 - Neeti -- [Week 6] --todo--
-
 
 ## Week 05 Homework
 
@@ -79,8 +84,6 @@
 - Isaiah -- [Week 5: Local Data, Sensors](https://github.com/Isaiah-Bayas/week5-local-data-sensors) --work in progress--
 - Neeti -- [Week 5] --todo--
 
-
-
 ## Week 04 Homework
 
 - create your own multi-screen SwiftUI app that incorporates time and/or audio playback
@@ -103,7 +106,6 @@
 - Isaiah -- [Week 4: Swift UI, Audio](https://github.com/Isaiah-Bayas/week4-swift-ui-audio) --work in progress--
 - Neeti -- [Week 4](https://github.com/neeti-s/Week4-Neeti) --todo--
 
-
 ## Week 03 Homework
 
 - complete any missing work OR: create your own multi-screen SwiftUI app
@@ -122,7 +124,7 @@
 - Levitia -- [Week 3](https://github.com/lvtss/Week03-Levitia) -- custom fonts --
 - Angie -- [week 2 : Image](https://github.com/mobilelabclass-itp/content-2023/wiki/19-3666-Angie) --completed week2--
 - Isaiah -- [Week3: Swift UI, Images](https://github.com/Isaiah-Bayas/week3-swift-ui-images) --work in progress--
-- Neeti  -- [Week 3](https://github.com/neeti-s/Week3-Neeti) --todo--
+- Neeti -- [Week 3](https://github.com/neeti-s/Week3-Neeti) --todo--
 
 ## Week 02 Homework
 
