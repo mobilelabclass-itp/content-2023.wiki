@@ -5,7 +5,9 @@
 - Maps or Firebase
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/09_multi.md#homework-week09)
 
-**Week 08 Homework Links**
+**Week 09 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week09-nickname)
 
 ## Week 08 Homework
 
@@ -15,7 +17,7 @@
 
 **Week 08 Homework Links**
 
-- Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+- Your Name -- [Title of homework](Link to your homework repo Week08-nickname)
 - Sam -- [Video_edit](https://github.com/samankzz/Week08)
 - Kota -- [Video Manipulate](https://github.com/kotakuromaru/Week06-Kota.git)
 - Mingren -- [Week 8](https://github.com/MingrenFu/Week08-Mingren)
@@ -29,7 +31,7 @@
 
 **Week 07 Homework Links**
 
-- Your Name -- [Title of homework](Link to your homework repo Week06-nickname)
+- Your Name -- [Title of homework](Link to your homework repo Week07-nickname)
 - Sam -- [Different Instafilters](https://github.com/samankzz/week07)
 - Kota -- [Image Select](https://github.com/kotakuromaru/Week06-Kota)
 - Levitia -- [Photo Filters](https://github.com/lvtss/Week-07-Lev)
