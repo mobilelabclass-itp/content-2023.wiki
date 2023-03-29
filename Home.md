@@ -22,6 +22,7 @@
 - Kota -- [Video Manipulate](https://github.com/kotakuromaru/Week06-Kota.git)
 - Mingren -- [Week 8](https://github.com/MingrenFu/Week08-Mingren)
 - Bosung -- [Video Manipulate](https://github.com/bosunggg/Week08-Bosung)
+- Lydia -- [Week 8](https://github.com/lydia-lll/Week08_Lydia)
 
 ## Week 07 Homework
 
