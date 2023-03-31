@@ -2,7 +2,7 @@
 
 ## Week 09 Homework
 
-- Maps or Firebase
+- Using Map Demo app or Firebase tutorial
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/09_multi.md#homework-week09)
 
 **Week 09 Homework Links**
