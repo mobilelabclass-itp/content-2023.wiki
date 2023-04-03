@@ -64,6 +64,7 @@
 - Joann -- [iDine](https://github.com/joannmyung/Week6-iDIne.git)
 - Isaiah -- [Week 6: Local Data, Swift UI](https://github.com/Isaiah-Bayas/week6-local-data-swift-ui) --work in progress--
 - Neeti -- [Week 6] --todo--
+- Daniel -- [Week 6: Movie List](https://github.com/DanNoblem/Week06-DanNoble)
 
 ## Week 05 Homework
 
