@@ -12,7 +12,7 @@
 - Your Name -- [Title of homework](Link to your homework repo Week09-nickname)
 - Daniel -- [Week 9: Saving list information](https://github.com/DanNoblem/Week09-DanNoble)
 - Sam --[Final_project_outline](https://github.com/samankzz/project_phase1)
-- Mingren --[Firebase App](https://github.com/MingrenFu/Week09-Mingren)
+- Mingren -- [Firebase App](https://github.com/MingrenFu/Week09-Mingren)
 - Lydia -- [Fire Card with Counter](https://github.com/lydia-lll/Week09_Lydia)
 
 ## Week 08 Homework
