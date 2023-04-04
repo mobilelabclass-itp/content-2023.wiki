@@ -1,5 +1,6 @@
 # 03-3668-Mingren-(Michael)
 
+## Week 1
 I've decided to use [Swift 5 Essential Training on Linkedin Learning](https://www.linkedin.com/learning/swift-5-essential-training) and [100 days of Swift UI](https://www.hackingwithswift.com/100/swiftui) to support my understanding of Swift programming.
 
 As someone with no prior experience in Swift language, I found the lessons from these 2 resources explain the concepts very well and make it comfortable for me to digest the knowledge.
@@ -28,4 +29,4 @@ I learned the use of switch statements over the past week. By using the switch s
 I spent quite some time learning about outlineGroup over the past week. Since my goal is to store multiple files under each category on the menu, I think outlineGroup() documentation from the Apple Developer site is a great way for me to achieve my goals. I've also spent some time learning about the backend over the past week.
 
 ## Week 9
-This week, I learned a lot while exploring the tutorial on Kodeco over the past week. I managed to create a database for my app on Firebase. By incorporating Firebase, my app can sync data in real-time, authenticate users, monitor online user status, and allows users to add data even without the internet. 
+I managed to create a database for my app on Firebase this past week. As I explored the tutorial on Kodeco, I can see a lot of possibilities using Firebase. By incorporating Firebase, my app can sync data in real-time, authenticate users, monitor online user status, and allows users to add data even without the internet. 
