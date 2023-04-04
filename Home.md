@@ -10,6 +10,7 @@
 **Week 09 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week09-nickname)
+- Daniel -- [Week 9: Saving list information](https://github.com/DanNoblem/Week09-DanNoble)
 
 ## Week 08 Homework
 
