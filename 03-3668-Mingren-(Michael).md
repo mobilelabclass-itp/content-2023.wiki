@@ -25,4 +25,7 @@ This week, I managed to incorporate some animations into the app. In this versio
 I learned the use of switch statements over the past week. By using the switch statement, I was able to build a photo manipulation app for people to select various filters on the home page. Once the users select a filter, they can choose an image from the photo library and apply their desired effects using the slider at the bottom. There's also a "Save" button for them to download the edited version of the image.
 
 ## Week 8
-I spent quite some time learning about outlineGroup over the past week. 
+I spent quite some time learning about outlineGroup over the past week. Since my goal is to store multiple files under each category on the menu, I think outlineGroup() documentation from the Apple Developer site is a great way for me to achieve my goals. I've also spent some time learning about the backend over the past week.
+
+## Week 9
+This week, I learned a lot while exploring the tutorial on Kodeco over the past week. I managed to create a database for my app on Firebase. By incorporating Firebase, my app can sync data in real-time, authenticate users, monitor online user status, and allows users to add data even without the internet. 
