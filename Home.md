@@ -30,6 +30,7 @@
 - Bosung -- [Video Manipulate](https://github.com/bosunggg/Week08-Bosung)
 - Lydia -- [Week 8](https://github.com/lydia-lll/Week08_Lydia)
 - Joann -- [Week 8 : Video Filter](https://github.com/joannmyung/week8_FilterTheWorld)
+- Alexsa -- [Week 8](https://github.com/ADT7577/Week-8--Alexsa.git)
 
 ## Week 07 Homework
 
