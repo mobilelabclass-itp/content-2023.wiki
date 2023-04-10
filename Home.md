@@ -2,6 +2,13 @@
 
 ## Week 10 Homework
 
+- write your final project proposal on your wiki page
+- [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/10_multi.md#homework-week10)
+
+**Week 10 Homework Links**
+
+- Your Name -- [Title of homework](Link to your homework repo Week10-nickname)
+
 ## Week 09 Homework
 
 - Using Map Demo app or Firebase tutorial
