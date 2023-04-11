@@ -14,6 +14,7 @@
 - Mingren --[Subscription Tracking App](https://github.com/MingrenFu/Week10-Mingren)
 - Levitia --[Habit & Mood Tracking App](https://github.com/lvtss/Week10-Final-Levitia)
 - Joann -- [Food Recipe Saver App](https://github.com/joannmyung/RecipeSaverApp)
+- Lydia --[Opera Band App](https://github.com/mobilelabclass-itp/content-2023/wiki/07-4519-Lydia)
 
 ## Week 09 Homework
 
