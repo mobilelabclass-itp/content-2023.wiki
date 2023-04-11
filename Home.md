@@ -16,6 +16,7 @@
 - Joann -- [Food Recipe Saver App](https://github.com/joannmyung/RecipeSaverApp)
 - Lydia --[Opera Band App](https://github.com/mobilelabclass-itp/content-2023/wiki/07-4519-Lydia)
 - Bosung -- [Final Project-Emoji Photo Filter App](https://github.com/bosunggg/Week10/blob/main/README.md)
+- Joanna -- [Friends Location App](https://github.com/mobilelabclass-itp/content-2023/wiki/18-10175-Joanna)
 - Herui -- [Comment Board](https://github.com/metadata0/MoDev_Week11)
 
 ## Week 09 Homework
