@@ -15,14 +15,14 @@
 ### * Architecture:
 * MVC?
 ### * Milestones and Timeline
-*** Week1/ 4.18 - Basic functions
+* Week1/ 4.18 - Basic functions
 *  Face - Sound Mapping
 *  Use gestures to switch face filters
 *  UI navigation
-*** Week2/ 4.25 - Advanced Features & Design
+* Week2/ 4.25 - Advanced Features & Design
 *  Enable recording & storage
 *  Improve the design of face filters
-*** Week3/ 5.2 - User Test & Refine**
+* Week3/ 5.2 - User Test & Refine**
 *  User test
 *  Improve user experience based on feedback
-*** Week4 - Final Presentation**
+* Week4 - Final Presentation**
