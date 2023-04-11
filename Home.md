@@ -10,6 +10,7 @@
 - Your Name -- [Title of homework](Link to your homework repo Week10-nickname)
 
 - Sam --[Final_project_repo](https://github.com/samankzz/project_phase1)
+- Angie --[Public Toilet Finder](https://github.com/Angela-is-here/Appdev_final)
 
 ## Week 09 Homework
 
