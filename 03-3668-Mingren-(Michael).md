@@ -11,7 +11,7 @@ In terms of my plan, I'll be aiming to complete a section from both the Swift 5 
 I spent quite some time sharpening my programming skills with Swift over the past week. I continued with the [Swift 5 Essential Training](https://www.linkedin.com/learning/swift-5-essential-training) and [100 days of Swift UI](https://www.hackingwithswift.com/100/swiftui). I learned about parameters, arrays, and dictionaries methods from the tutorial. 
 
 ## Week 3
-I learned about Application control flows over the past week. Specific topics include the use of an if-statement with a comparison operator, optional binding, switch statement, and guard statement. Overall, I felt comfortable with most of the materials. However, I felt I need a little more time to dive deeper into the switch statement as that is something I felt struggled to remember when I watched the tutorial video.
+I learned about Application control flows over the past week. Specific topics include the use of an if-statement with a comparison operator, optional binding, switch statement, and guard statement. Overall, I felt comfortable with most of the materials. However, I felt I needed a little more time to dive deeper into the switch statement, as that is something I felt struggled to remember when I watched the tutorial video.
 
 ## Week 4 
 I learned a lot while working on my first Multi-screen app this week. Although I’ve encountered multiple challenges along the way, it was definitely worth it. I managed to create a simple music player app with three main tabs at the bottom navigation bar. In terms of the next steps, I would try to make the audio slider dynamic and add additional control options (such as forward and backward) for users to skip between tracks.
@@ -30,3 +30,6 @@ I spent quite some time learning about outlineGroup over the past week. Since my
 
 ## Week 9
 I managed to create a database for my app on Firebase this past week. As I explored the tutorial on Kodeco, I can see a lot of possibilities using Firebase. By incorporating Firebase, my app can sync data in real-time, authenticate users, monitor online user status, and allows users to add data even without the internet. 
+
+## Final Project Proposal
+For my final project, I wanted to create an app for people to keep track of subscriptions on their phones. The app will help users manage their monthly spending by providing a clear overview of all subscriptions and upcoming bills. The app will send a notification whenever a bill is due. Users can customize the notification setting. With the notification setting on, people can look at all their recurring charges at a glance and cancel any unneeded subscriptions (or free trials) in time before getting charged again.
