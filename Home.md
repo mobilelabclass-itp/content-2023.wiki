@@ -12,6 +12,7 @@
 - Sam --[Final_project_repo](https://github.com/samankzz/project_phase1)
 - Angie --[Public Toilet Finder](https://github.com/Angela-is-here/Appdev_final)
 - Mingren --[Subscription Tracking App](https://github.com/MingrenFu/Week10-Mingren)
+- Levitia --[Habit & Mood Tracking App](https://github.com/lvtss/Week10-Final-Levitia)
 
 ## Week 09 Homework
 
