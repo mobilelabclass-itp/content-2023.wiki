@@ -4,7 +4,6 @@
 
 - write your final project proposal on your wiki page
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/10_multi.md#homework-week10)
-- Bosung(https://github.com/bosunggg/Week10/blob/main/README.md)
 
 **Week 10 Homework Links**
 
@@ -16,6 +15,7 @@
 - Levitia --[Habit & Mood Tracking App](https://github.com/lvtss/Week10-Final-Levitia)
 - Joann -- [Food Recipe Saver App](https://github.com/joannmyung/RecipeSaverApp)
 - Lydia --[Opera Band App](https://github.com/mobilelabclass-itp/content-2023/wiki/07-4519-Lydia)
+- Bosung -- [Final Project-Emoji Photo Filter App](https://github.com/bosunggg/Week10/blob/main/README.md)
 
 ## Week 09 Homework
 
