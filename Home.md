@@ -8,7 +8,7 @@
 **Week 11 Homework Links**
 
 - Your Name -- [Title of homework](Link to your homework repo Week11-nickname)
-- Mingren -- [Subscription Tracking App - V2.0](https://github.com/MingrenFu/Week11-Mingren)
+- Mingren -- [Subscription Tracking App - V2](https://github.com/MingrenFu/Week11-Mingren)
 
 ## Week 10 Homework
 
