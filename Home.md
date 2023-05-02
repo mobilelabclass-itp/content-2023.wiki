@@ -10,7 +10,7 @@
 - Daniel -- [Journaling App](https://github.com/DanNoblem/Journaling-App)
 - Angie -- [Expense tracking App](https://github.com/Angela-is-here/angie_final_appdev)
 - Bosung -- [AI Image Generator](https://github.com/bosunggg/Week14-Bosung)
-
+- Jocelyn -- [DAZI APP)(https://github.com/jw6439/DAZI)
 ## Week 11 Homework
 
 - present and discuss progress|plans|problems and update your wiki page
