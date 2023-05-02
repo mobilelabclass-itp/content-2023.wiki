@@ -11,7 +11,7 @@
 - present and discuss progress|plans|problems and update your wiki page
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/11_proposal.md#homework-week11)
 - [Mingren] (https://github.com/MingrenFu/AppFinal-Mingren)
-- Joann - [Final - RecipeSaver App](https://github.com/joannmyung/Final)
+- Joann -- [RecipeSaver App](https://github.com/joannmyung/Final)
 
 **Week 11 Homework Links**
 
