@@ -1,5 +1,11 @@
 # Welcome to the Mobile App Development Lab 2023 wiki!
 
+## Week 14 Final Project Presentations
+
+- update your wiki page with notes on your final project
+
+- Your Name -- [Title of Final Project](Link to your project repo)
+
 ## Week 11 Homework
 
 - present and discuss progress|plans|problems and update your wiki page
