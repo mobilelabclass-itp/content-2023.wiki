@@ -44,6 +44,7 @@
 - Joanna -- [Destination Location App](https://github.com/mobilelabclass-itp/content-2023/wiki/18-10175-Joanna)
 - Herui -- [Comment Board](https://github.com/metadata0/MoDev_Week11)
 - Alexsa -- [BookBum: A Social Media App for Books](https://github.com/ADT7577/BookBum.git)
+- Jocelyn -- [App to find likeminded peers](https://github.com/jw6439/Proposal1.git)
 
 ## Week 09 Homework
 
