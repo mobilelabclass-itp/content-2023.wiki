@@ -9,6 +9,7 @@
 - Kota & Joann -- Joann: [RecipeSaver App](https://github.com/joannmyung/Final) | Kota: [Recipe App](https://github.com/kotakuromaru/RecipesAPP)
 - Daniel -- [Journaling App](https://github.com/DanNoblem/Journaling-App)
 - Angie -- [Expense tracking App](https://github.com/Angela-is-here/angie_final_appdev)
+- Bosung -- [AI Image Generator](https://github.com/bosunggg/Week14-Bosung)
 
 ## Week 11 Homework
 
