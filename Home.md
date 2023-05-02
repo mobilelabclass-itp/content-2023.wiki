@@ -4,7 +4,7 @@
 
 - update your wiki page with notes on your final project
 
-- Your Name -- [Title of Final Project](Link to your project repo)
+- Lydia -- [Peking Opera AR Band](https://github.com/lydia-lll/FinalProject_OperaBand)
 
 ## Week 11 Homework
 
