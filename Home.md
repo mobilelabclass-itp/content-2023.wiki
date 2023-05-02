@@ -5,12 +5,12 @@
 - update your wiki page with notes on your final project
 
 - Lydia -- [Peking Opera AR Band](https://github.com/lydia-lll/FinalProject_OperaBand)
+- Mingren -- [Subscription Tracking App](https://github.com/MingrenFu/AppFinal-Mingren)
 
 ## Week 11 Homework
 
 - present and discuss progress|plans|problems and update your wiki page
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/11_proposal.md#homework-week11)
-- [Mingren] (https://github.com/MingrenFu/AppFinal-Mingren)
 - Joann -- [RecipeSaver App](https://github.com/joannmyung/Final)
 
 **Week 11 Homework Links**
