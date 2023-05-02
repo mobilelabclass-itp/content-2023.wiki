@@ -6,7 +6,7 @@
 
 - Lydia -- [Peking Opera AR Band](https://github.com/lydia-lll/FinalProject_OperaBand)
 - Mingren -- [Subscription Tracking App](https://github.com/MingrenFu/AppFinal-Mingren)
-- Kota & Joann -- Joann:[RecipeSaver App](https://github.com/joannmyung/Final) | Kota:[Recipe App](https://github.com/kotakuromaru/RecipesAPP)
+- Kota & Joann -- Joann: [RecipeSaver App](https://github.com/joannmyung/Final) | Kota: [Recipe App](https://github.com/kotakuromaru/RecipesAPP)
 
 ## Week 11 Homework
 
