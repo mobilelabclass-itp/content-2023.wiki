@@ -17,6 +17,7 @@
 - present and discuss progress|plans|problems and update your wiki page
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/11_proposal.md#homework-week11)
 - Joann -- [RecipeSaver App](https://github.com/joannmyung/Final)
+- Joanna -- [Socialoc: Destination Location App](https://github.com/naulli/Socialoc)
 
 **Week 11 Homework Links**
 
