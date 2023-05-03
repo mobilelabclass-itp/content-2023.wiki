@@ -12,12 +12,13 @@
 - Bosung -- [AI Image Generator](https://github.com/bosunggg/Week14-Bosung)
 - Levitia -- [Self-care App](https://github.com/lvtss/Week10-Final-Levitia)
 - Jocelyn -- [DAZI APP](https://github.com/jw6439/DAZI)
+ Joanna -- [Socialoc: Destination Location App](https://github.com/naulli/Socialoc)
+
 ## Week 11 Homework
 
 - present and discuss progress|plans|problems and update your wiki page
 - [details](https://github.com/mobilelabclass-itp/content-2023/blob/main/weeks/11_proposal.md#homework-week11)
 - Joann -- [RecipeSaver App](https://github.com/joannmyung/Final)
-- Joanna -- [Socialoc: Destination Location App](https://github.com/naulli/Socialoc)
 
 **Week 11 Homework Links**
 
