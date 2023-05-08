@@ -13,6 +13,8 @@
 - Levitia -- [Self-care App](https://github.com/lvtss/Week10-Final-Levitia)
 - Jocelyn -- [DAZI APP](https://github.com/jw6439/DAZI)
 - Joanna -- [Socialoc: Destination Location App](https://github.com/naulli/Socialoc)
+- Neeti -- [[Worry Calendar](https://github.com/neeti-s/Worry-Calendar)
+
 
 ## Week 11 Homework
 
