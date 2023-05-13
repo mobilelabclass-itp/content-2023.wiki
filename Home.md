@@ -14,6 +14,7 @@
 - Jocelyn -- [DAZI APP](https://github.com/jw6439/DAZI)
 - Joanna -- [Socialoc: Destination Location App](https://github.com/naulli/Socialoc)
 - Neeti -- [[Worry Calendar](https://github.com/neeti-s/Worry-Calendar)
+- Sam --[Final_project_ready](https://github.com/samankzz/project_phase1)
 
 
 ## Week 11 Homework
